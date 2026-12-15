@@ -27,3 +27,5 @@ value makes duplicate numbers free, input is read and parsed in one pass, and
 output is assembled with a single join and written once. Imports are kept to
 `os` plus `math.gcd` so interpreter start-up stays minimal under the
 0.75-second cap.
+
+Deterministic constants only; identical bytes on every run.
